@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Social - Connexion</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="auth-container">
+    <h1>Mini Social</h1>
+
+    <div class="form-box">
+        <h2>Inscription</h2>
+        <input type="text" id="signupUsername" placeholder="Nom d'utilisateur">
+        <input type="password" id="signupPassword" placeholder="Mot de passe">
+        <button onclick="signup()">S'inscrire</button>
+    </div>
+
+    <div class="form-box">
+        <h2>Connexion</h2>
+        <input type="text" id="loginUsername" placeholder="Nom d'utilisateur">
+        <input type="password" id="loginPassword" placeholder="Mot de passe">
+        <button onclick="login()">Se connecter</button>
+    </div>
+
+    <div id="message"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
